@@ -7,8 +7,6 @@ services:
       default:
         ipv4_address: ${FRONTEND_IP}
       ws-gear: {}
-    ports:
-      - "4001:80"
 
   backend:
     image: ghcr.io/schamppu/walkscape-gear-backend:dev
